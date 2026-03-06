@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>UsedCart - Used Items Marketplace</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- App Header with Logo -->
+  <header class="app-header">
+    <img src="C:\Users\karee\OneDrive\Desktop\usedmarket\images\image1.jpg" alt="UsedCart Logo" class="logo">
+    <h1>UsedCart</h1>
+  </header>
+
+  <h2>Sell Your Item</h2>
+
+  <form id="itemForm" enctype="multipart/form-data">
+    <input type="text" name="title" placeholder="Item Name" required>
+    <input type="number" name="price" placeholder="Price (₹)" required>
+    <textarea name="description" placeholder="Description"></textarea>
+    <input type="file" name="image" accept="image/*" required>
+    <button type="submit">Add Item</button>
+  </form>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
